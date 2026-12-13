@@ -14,7 +14,7 @@
     "@parcel/packager-raw-url": "2.16.4",
     "@parcel/transformer-webmanifest": "2.16.4",
     "parcel": "2.16.4",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "commit-and-tag-version": "13.6.0"
   },
   "browserslist": [
